@@ -688,7 +688,6 @@
 	Importing a translation needs a file picker, which this window doesn't have.	Importar una traducción requiere un selector de archivos, que esta ventana no tiene.
 	Import translation	Importar traducción
 	Installed {name}: {translated} of {total} strings translated.	Se instaló {name}: {translated} de {total} cadenas traducidas.
-	Interface language	Idioma de la interfaz
 	It could not be forgotten for the next start: {error}	No se pudo olvidar para el próximo inicio: {error}
 	It could not be kept for the next start: {error}	No se pudo conservar para el próximo inicio: {error}
 	No string has a translation yet: fill in "translation" in the file.	Ninguna cadena tiene traducción todavía: complete "translation" en el archivo.
@@ -749,7 +748,6 @@
 	Whoosh	Zumbido
 	Drum Roll	Redoble de tambor
 	Laser	Láser
-	Curve	Curva
 	Freeform: Shape	Forma libre: forma
 	Freeform: Scribble	Forma libre: garabato
 	  Format:	  Formato:
@@ -773,23 +771,9 @@
 	Top Left Corner	Esquina superior izquierda
 	Bevel	Bisel
 	Dashes	Guiones
-	Weight	Grosor
-	Align	Alinear
-	Rotate	Girar
-	Arrows	Flechas
-	Shadow	Sombra
-	Glow	Resplandor
-	Group	Agrupar
 	Layout	Diseño
-	Color	Color
-	Properties	Propiedades
-	Appearance	Apariencia
 	Settings	Configuración
-	Templates	Plantillas
-	Bring to Front	Traer al frente
-	Send to Back	Enviar al fondo
 	Next ▶	Siguiente ▶
-	Reset	Restablecer
 	Alert	Alerta
 	Arrow down	Flecha abajo
 	Arrow left	Flecha izquierda
@@ -1033,41 +1017,28 @@
 	Every slide as its own picture	Cada diapositiva como una imagen propia
 	JPEG Pictures, all slides (*.jpg)	Imágenes JPEG, todas las diapositivas (*.jpg)
 	Every slide as its own compressed picture	Cada diapositiva como una imagen comprimida propia
-	Title	Título
 	Add a title	Añadir un título
-	Subject	Asunto
 	Specify the subject	Especificar el asunto
 	Tags	Etiquetas
 	Add a tag	Añadir una etiqueta
 	Categories	Categorías
 	Add a category	Añadir una categoría
-	Company	Empresa
 	Specify the company	Especificar la empresa
-	Comments	Comentarios
 	Add comments	Añadir comentarios
-	Author	Autor
 	Add an author	Añadir un autor
 	Check for Issues	Buscar problemas
 	Inspect Presentation	Inspeccionar presentación
 	Before you share it, check the presentation for things people with disabilities might find hard to read.	Antes de compartirla, compruebe si la presentación contiene elementos que a las personas con discapacidad les pueda costar leer.
-	Revert	Revertir
 	Manage Presentation	Administrar presentación
 	There are no unsaved changes.	No hay cambios sin guardar.
 	This presentation has unsaved changes. Revert goes back to the saved file.	Esta presentación tiene cambios sin guardar. Revertir vuelve al archivo guardado.
 	This presentation has never been saved.	Esta presentación nunca se ha guardado.
-	Size	Tamaño
 	Hidden slides	Diapositivas ocultas
-	Location	Ubicación
 	Credits	Créditos
 	The people and models who built DeckCraft.	Las personas y los modelos que crearon DeckCraft.
-	Light	Claro
-	Dark	Oscuro
-	Download	Descargar
-	Save	Guardar
 	Download the file	Descargar el archivo
 	Save to the page	Guardar en la página
 	Choose where to save	Elegir dónde guardar
-	Print	Imprimir
 	Print All Slides	Imprimir todas las diapositivas
 	Print Current Slide	Imprimir la diapositiva actual
 	Custom Range	Intervalo personalizado
@@ -1081,27 +1052,18 @@
 	Handouts (9 slides per page)	Documentos (9 diapositivas por página)
 	Landscape Orientation	Orientación horizontal
 	Portrait Orientation	Orientación vertical
-	Orientation	Orientación
 	Edit Header & Footer	Editar encabezado y pie de página
 	{current} of {total}	{current} de {total}
 	Create PDF Document	Crear documento PDF
 	Create PDF	Crear PDF
 	{n} slides per page	{n} diapositivas por página
-	Save As	Guardar como
-	Previous Page	Página anterior
-	Next Page	Página siguiente
-	Black	Negro
 	Black on	Negro activado
-	White	Blanco
 	White on	Blanco activado
-	All	Todas
 	All slides on	Todas las diapositivas activado
-	Zoom	Zoom
 	Zoom on	Zoom activado
 	Zoom…	Zoom…
 	End	Fin
 	Pause	Pausa
-	Resume	Reanudar
 	◀ Previous	◀ Anterior
 	Slide {current} of {total}	Diapositiva {current} de {total}
 	Presenter View — DeckCraft	Vista del moderador — DeckCraft
@@ -1136,9 +1098,6 @@
 	Align text to the {l} of the cell	Alinear el texto a {l} de la celda
 	Narrow	Estrecho
 	Wide	Ancho
-	Normal	Normal
-	Top	Arriba
-	Bottom	Abajo
 	Exactly	Exactamente
 	Multiple	Múltiple
 	Before text	Antes del texto
@@ -1224,12 +1183,12 @@
 	Corner Point	Punto de esquina
 	Add Vertical Guide	Agregar guía vertical
 	Add Horizontal Guide	Agregar guía horizontal
-	Choose a font	Elige una fuente
+	Choose a font	Elija una fuente
 	Font size must be a number	El tamaño de fuente debe ser un número
 	Character spacing must be a number	El espaciado entre caracteres debe ser un número
-	Enter a scheme name.	Escribe un nombre para el esquema.
-	Choose a heading font.	Elige una fuente para los títulos.
-	Choose a body font.	Elige una fuente para el cuerpo.
+	Enter a scheme name.	Escriba un nombre para el esquema.
+	Choose a heading font.	Elija una fuente para los títulos.
+	Choose a body font.	Elija una fuente para el cuerpo.
 	Heading font	Fuente de títulos
 	Body font	Fuente del cuerpo
 	Heading sample  {major}	Muestra de título  {major}
@@ -1243,9 +1202,9 @@
 	Align Bottom	Alinear abajo
 	Align to Slide	Alinear a la diapositiva
 	Align Selected Objects	Alinear objetos seleccionados
-	End of slide show, click to exit.	Fin de la presentación, haz clic para salir.
+	End of slide show, click to exit.	Fin de la presentación, haga clic para salir.
 	Go to slide {n}	Ir a la diapositiva {n}
-	Click the slide to zoom in. Esc cancels.	Haz clic en la diapositiva para ampliarla. Esc cancela.
+	Click the slide to zoom in. Esc cancels.	Haga clic en la diapositiva para ampliarla. Esc cancela.
 	Slide {slide}   Total {total}	Diapositiva {slide}   Total {total}
 	Slide timings recorded.	Se registraron los tiempos de las diapositivas.
 	English (United States)	Inglés (Estados Unidos)
@@ -1260,7 +1219,7 @@
 	Slide Zoom	Zoom de diapositiva
 	Section Zoom	Zoom de sección
 	Summary Zoom	Zoom de resumen
-	The presentation has no sections. Add one with Home › Section.	La presentación no tiene secciones. Agrega una con Inicio › Sección.
+	The presentation has no sections. Add one with Home › Section.	La presentación no tiene secciones. Agregue una con Inicio › Sección.
 	No slides.	No hay diapositivas.
 	Sample deck: Northern Lights	Presentación de ejemplo: Auroras boreales
 	(missing)	(no encontrado)
@@ -1297,15 +1256,13 @@
 	DeckCraft can't find “{text}”.	DeckCraft no encuentra «{text}».
 	No synonyms for "{word}".	No hay sinónimos de «{word}».
 	Look up	Buscar
-	Insert	Insertar
 	Show Slide	Mostrar diapositiva
 	Action Button: {k}	Botón de acción: {k}
 	Decorative Text style {n}	Estilo de texto decorativo {n}
 	Add to Quick Access Toolbar	Agregar a la barra de herramientas de acceso rápido
 	Couldn't save AutoRecover information: {error}	No se pudo guardar la información de recuperación automática: {error}
-	Version {version}	Versión {version}
 	Decimal	Decimal
-	Enter a zoom percent	Escribe un porcentaje de zoom
+	Enter a zoom percent	Escriba un porcentaje de zoom
 	The Eyedropper takes colours from a slide	El cuentagotas toma colores de una diapositiva
 	No sound: {err}	Sin sonido: {err}
 	Start: {start}s, End: {end}s	Inicio: {start} s, fin: {end} s
@@ -1322,15 +1279,12 @@
 	Both	Ambos
 	Box In	Cuadro hacia dentro
 	Box Out	Cuadro hacia fuera
-	Characters	Caracteres
-	Circle	Círculo
 	Circle In	Círculo hacia dentro
 	Circle Out	Círculo hacia fuera
 	Clockwise	Sentido horario
 	Counter Clockwise	Sentido antihorario
 	Counterclockwise	Sentido antihorario
 	Cut	Corte
-	Diamond	Rombo
 	Diamond In	Rombo hacia dentro
 	Diamond Out	Rombo hacia fuera
 	Diamonds From Bottom	Rombos desde abajo
@@ -1348,17 +1302,14 @@
 	From Top	Desde arriba
 	From Top-Left	Desde arriba a la izquierda
 	From Top-Right	Desde arriba a la derecha
-	Hexagon	Hexágono
 	Hexagons From Bottom	Hexágonos desde abajo
 	Hexagons From Left	Hexágonos desde la izquierda
 	Hexagons From Right	Hexágonos desde la derecha
 	Hexagons From Top	Hexágonos desde arriba
-	Horizontal	Horizontal
 	Horizontal In	Horizontal hacia dentro
 	Horizontal Out	Horizontal hacia fuera
 	In Bounce	Entrada con rebote
 	In with Bounce	Entrada con rebote
-	Left	Izquierda
 	Left Down	Izquierda abajo
 	Left Up	Izquierda arriba
 	Octagon	Octógono
@@ -1366,10 +1317,8 @@
 	Out with Bounce	Salida con rebote
 	Particles In	Partículas hacia dentro
 	Particles Out	Partículas hacia fuera
-	Pentagon	Pentágono
 	Plus In	Cruz hacia dentro
 	Plus Out	Cruz hacia fuera
-	Right	Derecha
 	Right Down	Derecha abajo
 	Right Up	Derecha arriba
 	Single Left	Simple a la izquierda
@@ -1379,7 +1328,6 @@
 	Smoothly From Right	Suavemente desde la derecha
 	Smoothly Left	Suavemente a la izquierda
 	Smoothly Right	Suavemente a la derecha
-	Square	Cuadrado
 	Strips In	Tiras hacia dentro
 	Strips Out	Tiras hacia fuera
 	Through Black	A través de negro
@@ -1393,15 +1341,10 @@
 	To Top	Hacia arriba
 	To Top-Left	Hacia arriba a la izquierda
 	To Top-Right	Hacia arriba a la derecha
-	Triangle	Triángulo
 	Up	Hacia arriba
-	Vertical	Vertical
 	Vertical In	Vertical hacia dentro
 	Vertical Out	Vertical hacia fuera
 	Wedge	Cuña
-	Words	Palabras
-	Zoom In	Acercar
-	Zoom Out	Alejar
 	Zoom and Rotate	Zoom y giro
 	Airplane	Avión de papel
 	Blinds	Persianas
@@ -1419,7 +1362,6 @@
 	Fall Over	Caer
 	Ferris Wheel	Noria
 	Flash	Destello
-	Flip	Voltear
 	Fly Through	Atravesar
 	Fracture	Fractura
 	Gallery	Galería
@@ -1438,14 +1380,11 @@
 	Random Bars	Barras aleatorias
 	Reveal	Revelar
 	Ripple	Ondulación
-	Shape	Forma
 	Shred	Triturar
-	Split	Dividir
 	Switch	Cambiar
 	Uncover	Descubrir
 	Vortex	Vórtice
 	Wind	Viento
-	Window	Ventana
 	Wipe	Barrido
 	Appear	Aparecer
 	Fly In	Entrada volando
@@ -1457,7 +1396,6 @@
 	Dissolve In	Disolver hacia dentro
 	Peek In	Asomar hacia dentro
 	Strips	Tiras
-	Expand	Expandir
 	Rise Up	Elevarse
 	Spinner	Giratorio
 	Pulse	Pulso
@@ -1466,14 +1404,10 @@
 	Spin	Girar
 	Grow/Shrink	Aumentar o reducir
 	Desaturate	Reducir saturación
-	Darken	Oscurecer
-	Lighten	Aclarar
-	Transparency	Transparencia
 	Object Color	Color del objeto
 	Complementary Color	Color complementario
 	Line Color	Color de línea
 	Fill Color	Color de relleno
-	Underline	Subrayado
 	Bold Flash	Destello en negrita
 	Wave	Ola
 	Disappear	Desaparecer
@@ -1484,7 +1418,6 @@
 	Peek Out	Asomar hacia fuera
 	Sink Down	Hundirse
 	Contract	Contraer
-	Lines	Líneas
 	Arcs	Arcos
 	Turns	Giros
 	Loops	Bucles
@@ -1507,7 +1440,6 @@
 	5 Point Star	Estrella de 5 puntas
 	6 Point Star	Estrella de 6 puntas
 	8 Point Star	Estrella de 8 puntas
-	Heart	Corazón
 	Crescent Moon	Luna creciente
 	Football	Balón de fútbol americano
 	Curved Square	Cuadrado curvo
@@ -1518,8 +1450,6 @@
 	Peanut	Cacahuete
 	Neutron	Neutrón
 	Custom Path	Trayectoria personalizada
-	Play	Reproducir
-	Stop	Detener
 	Coral Reef	Arrecife de coral
 	Ember	Brasa
 	Harbor	Puerto

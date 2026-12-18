@@ -1163,30 +1163,15 @@
 	Whoosh	Whoosh
 	Drum Roll	Trommelwirbel
 	Laser	Laser
-	Curve	Kurve
 	Freeform: Shape	Freihandform: Form
 	Freeform: Scribble	Freihandform: Kritzeln
 	  Format:	  Format:
 	Interface size:	Größe der Oberfläche:
 	Link…	Link…
 	Standard (4:3)	Standard (4:3)
-	Weight	Stärke
-	Align	Ausrichten
-	Rotate	Drehen
-	Arrows	Pfeile
-	Shadow	Schatten
 	Glow	Leuchteffekt
-	Group	Gruppieren
-	Layout	Layout
-	Color	Farbe
-	Properties	Eigenschaften
 	Appearance	Darstellung
-	Settings	Einstellungen
-	Templates	Vorlagen
-	Bring to Front	In den Vordergrund
-	Send to Back	In den Hintergrund
 	Next ▶	Weiter ▶
-	Reset	Zurücksetzen
 	Alert	Warnung
 	Arrow down	Pfeil nach unten
 	Arrow left	Pfeil nach links
@@ -1415,7 +1400,6 @@
 	Every slide as its own picture	Jede Folie als eigenes Bild
 	JPEG Pictures, all slides (*.jpg)	JPEG-Bilder, alle Folien (*.jpg)
 	Every slide as its own compressed picture	Jede Folie als eigenes komprimiertes Bild
-	Title	Titel
 	Add a title	Titel hinzufügen
 	Subject	Betreff
 	Specify the subject	Betreff angeben
@@ -1425,53 +1409,35 @@
 	Add a category	Kategorie hinzufügen
 	Company	Firma
 	Specify the company	Firma angeben
-	Comments	Kommentare
 	Add comments	Kommentare hinzufügen
 	Author	Autor
 	Add an author	Autor hinzufügen
 	Check for Issues	Auf Probleme prüfen
 	Inspect Presentation	Präsentation prüfen
 	Before you share it, check the presentation for things people with disabilities might find hard to read.	Prüfen Sie vor dem Teilen, ob die Präsentation Elemente enthält, die für Menschen mit Behinderungen schwer lesbar sein könnten.
-	Revert	Zurücksetzen
 	Manage Presentation	Präsentation verwalten
 	There are no unsaved changes.	Es gibt keine ungespeicherten Änderungen.
 	This presentation has unsaved changes. Revert goes back to the saved file.	Diese Präsentation hat ungespeicherte Änderungen. Zurücksetzen kehrt zur gespeicherten Datei zurück.
 	This presentation has never been saved.	Diese Präsentation wurde noch nie gespeichert.
-	Size	Größe
 	Hidden slides	Ausgeblendete Folien
 	Location	Speicherort
 	Credits	Mitwirkende
 	The people and models who built DeckCraft.	Die Menschen und Modelle, die DeckCraft gebaut haben.
-	Light	Hell
-	Dark	Dunkel
-	Download	Herunterladen
-	Save	Speichern
-	Print	Drucken
 	Print All Slides	Alle Folien drucken
 	Print Current Slide	Aktuelle Folie drucken
 	Custom Range	Benutzerdefinierter Bereich
 	Landscape Orientation	Querformat
 	Portrait Orientation	Hochformat
-	Orientation	Ausrichtung
 	Edit Header & Footer	Kopf- und Fußzeile bearbeiten
 	{current} of {total}	{current} von {total}
 	Create PDF Document	PDF-Dokument erstellen
 	Create PDF	PDF erstellen
 	{n} slides per page	{n} Folien pro Seite
-	Save As	Speichern unter
-	Previous Page	Vorherige Seite
-	Next Page	Nächste Seite
-	Black	Schwarz
 	Black on	Schwarz an
-	White	Weiß
 	White on	Weiß an
-	All	Alle
 	All slides on	Alle Folien an
-	Zoom	Zoom
 	Zoom on	Zoom an
 	Zoom…	Zoom…
-	Pause	Pause
-	Resume	Fortsetzen
 	◀ Previous	◀ Zurück
 	Slide {current} of {total}	Folie {current} von {total}
 	Presenter View — DeckCraft	Referentenansicht — DeckCraft
@@ -1479,7 +1445,7 @@
 	Do you want to save the changes you made to {what}?	Möchten Sie die an {what} vorgenommenen Änderungen speichern?
 	Do you want to save the changes you made to “{name}”?	Möchten Sie die an „{name}“ vorgenommenen Änderungen speichern?
 
-	Choose a Diagram Graphic	Diagrammgrafik auswählen
+	Choose a Diagram Graphic	Schaubild auswählen
 	Keep mouse cursor visible	Mauszeiger sichtbar lassen
 	Letter (8.5 × 11 in)	Letter (8,5 × 11 Zoll)
 	Legal (8.5 × 14 in)	Legal (8,5 × 14 Zoll)
@@ -1501,9 +1467,6 @@
 	Diagonal Up Border	Diagonaler Rahmen nach oben
 	Dot	Gepunktet
 	Align text to the {l} of the cell	Text {l} in der Zelle ausrichten
-	Normal	Normal
-	Top	Oben
-	Bottom	Unten
 	Entrance	Eingang
 	Emphasis	Betont
 	Exit	Ausgang
@@ -1589,10 +1552,8 @@
 	Number must be a whole number from 1 to 16	Die Zahl muss eine ganze Zahl von 1 bis 16 sein
 	Spacing must be from 0 to 22 inches	Der Abstand muss zwischen 0 und 22 Zoll liegen
 	Look up	Nachschlagen
-	Insert	Einfügen
 	Show Slide	Folie einblenden
 	Action Button: {k}	Aktionsschaltfläche: {k}
-	Version {version}	Version {version}
 	No sound: {err}	Kein Ton: {err}
 	Start: {start}s, End: {end}s	Start: {start} s, Ende: {end} s
 	1 Spoke	1 Speiche
@@ -1603,18 +1564,14 @@
 	Across	Horizontal
 	Black Left	Schwarz links
 	Black Right	Schwarz rechts
-	Both	Beide
 	Box In	Rechteck ein
 	Box Out	Rechteck aus
-	Characters	Zeichen
-	Circle	Kreis
 	Circle In	Kreis ein
 	Circle Out	Kreis aus
 	Clockwise	Im Uhrzeigersinn
 	Counter Clockwise	Gegen den Uhrzeigersinn
 	Counterclockwise	Gegen den Uhrzeigersinn
 	Cut	Schnitt
-	Diamond	Raute
 	Diamond In	Raute ein
 	Diamond Out	Raute aus
 	Diamonds From Bottom	Rauten von unten
@@ -1623,7 +1580,6 @@
 	Diamonds From Top	Rauten von oben
 	Double Left	Doppelt links
 	Double Right	Doppelt rechts
-	Down	Nach unten
 	From Bottom	Von unten
 	From Bottom-Left	Von links unten
 	From Bottom-Right	Von rechts unten
@@ -1632,28 +1588,22 @@
 	From Top	Von oben
 	From Top-Left	Von links oben
 	From Top-Right	Von rechts oben
-	Hexagon	Sechseck
 	Hexagons From Bottom	Sechsecke von unten
 	Hexagons From Left	Sechsecke von links
 	Hexagons From Right	Sechsecke von rechts
 	Hexagons From Top	Sechsecke von oben
-	Horizontal	Horizontal
 	Horizontal In	Horizontal ein
 	Horizontal Out	Horizontal aus
 	In Bounce	Rein mit Sprung
 	In with Bounce	Rein mit Sprung
-	Left	Links
 	Left Down	Links unten
 	Left Up	Links oben
-	Octagon	Achteck
 	Out Bounce	Raus mit Sprung
 	Out with Bounce	Raus mit Sprung
 	Particles In	Partikel ein
 	Particles Out	Partikel aus
-	Pentagon	Fünfeck
 	Plus In	Kreuz ein
 	Plus Out	Kreuz aus
-	Right	Rechts
 	Right Down	Rechts unten
 	Right Up	Rechts oben
 	Single Left	Einfach links
@@ -1663,7 +1613,6 @@
 	Smoothly From Right	Weich von rechts
 	Smoothly Left	Weich nach links
 	Smoothly Right	Weich nach rechts
-	Square	Quadrat
 	Strips In	Streifen ein
 	Strips Out	Streifen aus
 	Through Black	Über Schwarz
@@ -1677,20 +1626,15 @@
 	To Top	Nach oben
 	To Top-Left	Nach links oben
 	To Top-Right	Nach rechts oben
-	Triangle	Dreieck
-	Up	Nach oben
-	Vertical	Vertikal
 	Vertical In	Vertikal ein
 	Vertical Out	Vertikal aus
 	Wedge	Keil
-	Words	Wörter
 	Zoom In	Hineinzoomen
 	Zoom Out	Herauszoomen
 	Zoom and Rotate	Zoomen und Drehen
 	Airplane	Flugzeug
 	Blinds	Jalousie
 	Box	Rechteck
-	Checkerboard	Schachbrett
 	Comb	Kamm
 	Conveyor	Förderband
 	Cover	Aufdecken
@@ -1710,7 +1654,6 @@
 	Glitter	Glitzer
 	Honeycomb	Waben
 	Morph	Morphen
-	None	Keine
 	Orbit	Umlaufbahn
 	Origami	Origami
 	Page Curl	Seitenumbruch
@@ -1718,18 +1661,14 @@
 	Peel Off	Abziehen
 	Prestige	Prestige
 	Push	Schieben
-	Random	Zufällig
 	Random Bars	Zufällige Balken
 	Reveal	Enthüllen
 	Ripple	Welle
-	Shape	Form
 	Shred	Schreddern
-	Split	Teilen
 	Switch	Wechseln
 	Uncover	Aufdecken
 	Vortex	Wirbel
 	Wind	Wind
-	Window	Fenster
 	Wipe	Wischen
 	Appear	Erscheinen
 	Fly In	Hineinfliegen
@@ -1749,17 +1688,11 @@
 	Teeter	Wippen
 	Spin	Drehen
 	Grow/Shrink	Vergrößern/Verkleinern
-	Desaturate	Entsättigen
-	Darken	Abdunkeln
-	Lighten	Aufhellen
-	Transparency	Transparenz
 	Object Color	Objektfarbe
 	Complementary Color	Komplementärfarbe
 	Line Color	Linienfarbe
 	Fill Color	Füllfarbe
-	Underline	Unterstreichen
 	Bold Flash	Fett blinken
-	Wave	Welle
 	Disappear	Verschwinden
 	Fly Out	Hinausfliegen
 	Float Out	Hinausschweben
@@ -1768,7 +1701,6 @@
 	Peek Out	Hinausgucken
 	Sink Down	Absinken
 	Contract	Zusammenziehen
-	Lines	Linien
 	Arcs	Bögen
 	Turns	Wendungen
 	Loops	Schleifen
@@ -1791,7 +1723,6 @@
 	5 Point Star	Stern mit 5 Zacken
 	6 Point Star	Stern mit 6 Zacken
 	8 Point Star	Stern mit 8 Zacken
-	Heart	Herz
 	Crescent Moon	Mondsichel
 	Football	Football
 	Curved Square	Gebogenes Quadrat
@@ -1802,7 +1733,6 @@
 	Peanut	Erdnuss
 	Neutron	Neutron
 	Custom Path	Benutzerdefinierter Pfad
-	Play	Wiedergeben
 	Stop	Beenden
 	Coral Reef	Korallenriff
 	Ember	Glut

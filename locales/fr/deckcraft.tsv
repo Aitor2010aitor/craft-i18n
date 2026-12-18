@@ -686,7 +686,6 @@
 	Importing a translation needs a file picker, which this window doesn't have.	L'importation d'une traduction nécessite un sélecteur de fichiers, que cette fenêtre n'a pas.
 	Import translation	Importer une traduction
 	Installed {name}: {translated} of {total} strings translated.	{name} installé : {translated} chaînes sur {total} traduites.
-	Interface language	Langue de l'interface
 	It could not be forgotten for the next start: {error}	Impossible de l'oublier pour le prochain démarrage : {error}
 	It could not be kept for the next start: {error}	Impossible de la conserver pour le prochain démarrage : {error}
 	No string has a translation yet: fill in "translation" in the file.	Aucune chaîne n'est encore traduite : renseignez « translation » dans le fichier.
@@ -747,7 +746,6 @@
 	Whoosh	Whoosh
 	Drum Roll	Roulement de tambour
 	Laser	Laser
-	Curve	Courbe
 	Freeform: Shape	Forme libre : forme
 	Freeform: Scribble	Forme libre : griffonnage
 	  Format:	  Format :
@@ -771,23 +769,11 @@
 	Top Left Corner	Coin supérieur gauche
 	Bevel	Biseau
 	Dashes	Tirets
-	Weight	Épaisseur
-	Align	Aligner
 	Rotate	Rotation
-	Arrows	Flèches
-	Shadow	Ombre
-	Glow	Lueur
-	Group	Grouper
-	Layout	Disposition
-	Color	Couleur
-	Properties	Propriétés
-	Appearance	Apparence
 	Settings	Paramètres
-	Templates	Modèles
 	Bring to Front	Premier plan
 	Send to Back	Arrière-plan
 	Next ▶	Suivant ▶
-	Reset	Réinitialiser
 	Alert	Alerte
 	Arrow down	Flèche vers le bas
 	Arrow left	Flèche vers la gauche
@@ -1031,7 +1017,6 @@
 	Every slide as its own picture	Chaque diapositive sous forme d'image distincte
 	JPEG Pictures, all slides (*.jpg)	Images JPEG, toutes les diapositives (*.jpg)
 	Every slide as its own compressed picture	Chaque diapositive sous forme d'image compressée distincte
-	Title	Titre
 	Add a title	Ajouter un titre
 	Subject	Objet
 	Specify the subject	Indiquer l'objet
@@ -1039,11 +1024,8 @@
 	Add a tag	Ajouter un mot clé
 	Categories	Catégories
 	Add a category	Ajouter une catégorie
-	Company	Société
 	Specify the company	Indiquer la société
-	Comments	Commentaires
 	Add comments	Ajouter des commentaires
-	Author	Auteur
 	Add an author	Ajouter un auteur
 	Check for Issues	Rechercher les problèmes
 	Inspect Presentation	Inspecter la présentation
@@ -1053,19 +1035,12 @@
 	There are no unsaved changes.	Il n'y a aucune modification non enregistrée.
 	This presentation has unsaved changes. Revert goes back to the saved file.	Cette présentation contient des modifications non enregistrées. Rétablir revient au fichier enregistré.
 	This presentation has never been saved.	Cette présentation n'a jamais été enregistrée.
-	Size	Taille
 	Hidden slides	Diapositives masquées
-	Location	Emplacement
 	Credits	Crédits
 	The people and models who built DeckCraft.	Les personnes et les modèles qui ont créé DeckCraft.
-	Light	Clair
-	Dark	Sombre
-	Download	Télécharger
-	Save	Enregistrer
 	Download the file	Télécharger le fichier
 	Save to the page	Enregistrer dans la page
 	Choose where to save	Choisir où enregistrer
-	Print	Imprimer
 	Print All Slides	Imprimer toutes les diapositives
 	Print Current Slide	Imprimer la diapositive actuelle
 	Custom Range	Plage personnalisée
@@ -1079,27 +1054,17 @@
 	Handouts (9 slides per page)	Documents (9 diapositives par page)
 	Landscape Orientation	Orientation paysage
 	Portrait Orientation	Orientation portrait
-	Orientation	Orientation
 	Edit Header & Footer	Modifier l'en-tête et le pied de page
 	{current} of {total}	{current} sur {total}
 	Create PDF Document	Créer un document PDF
 	Create PDF	Créer le PDF
 	{n} slides per page	{n} diapositives par page
-	Save As	Enregistrer sous
-	Previous Page	Page précédente
-	Next Page	Page suivante
-	Black	Noir
 	Black on	Noir activé
-	White	Blanc
 	White on	Blanc activé
-	All	Toutes
 	All slides on	Toutes les diapositives activé
-	Zoom	Zoom
 	Zoom on	Zoom activé
 	Zoom…	Zoom…
 	End	Fin
-	Pause	Pause
-	Resume	Reprendre
 	◀ Previous	◀ Précédent
 	Slide {current} of {total}	Diapositive {current} sur {total}
 	Presenter View — DeckCraft	Mode Présentateur — DeckCraft
@@ -1134,10 +1099,6 @@
 	Align text to the {l} of the cell	Aligner le texte {l} de la cellule
 	Narrow	Étroit
 	Wide	Large
-	Normal	Normal
-	Top	Haut
-	Center	Centre
-	Bottom	Bas
 	Exactly	Exactement
 	Multiple	Multiple
 	Before text	Avant le texte
@@ -1296,13 +1257,11 @@
 	DeckCraft can't find “{text}”.	DeckCraft ne trouve pas « {text} ».
 	No synonyms for "{word}".	Aucun synonyme de « {word} ».
 	Look up	Rechercher
-	Insert	Insérer
 	Show Slide	Afficher la diapositive
 	Action Button: {k}	Bouton d'action : {k}
 	Decorative Text style {n}	Style de texte décoratif {n}
 	Add to Quick Access Toolbar	Ajouter à la barre d'outils Accès rapide
 	Couldn't save AutoRecover information: {error}	Impossible d'enregistrer les informations de récupération automatique : {error}
-	Version {version}	Version {version}
 	Decimal	Décimale
 	Enter a zoom percent	Saisissez un pourcentage de zoom
 	The Eyedropper takes colours from a slide	La pipette prélève les couleurs d'une diapositive
@@ -1318,18 +1277,14 @@
 	Across	Horizontalement
 	Black Left	Noir à gauche
 	Black Right	Noir à droite
-	Both	Les deux
 	Box In	Boîte vers l'intérieur
 	Box Out	Boîte vers l'extérieur
-	Characters	Caractères
-	Circle	Cercle
 	Circle In	Cercle vers l'intérieur
 	Circle Out	Cercle vers l'extérieur
 	Clockwise	Sens horaire
 	Counter Clockwise	Sens antihoraire
 	Counterclockwise	Sens antihoraire
 	Cut	Coupure
-	Diamond	Losange
 	Diamond In	Losange vers l'intérieur
 	Diamond Out	Losange vers l'extérieur
 	Diamonds From Bottom	Losanges depuis le bas
@@ -1347,28 +1302,22 @@
 	From Top	Depuis le haut
 	From Top-Left	Depuis le haut à gauche
 	From Top-Right	Depuis le haut à droite
-	Hexagon	Hexagone
 	Hexagons From Bottom	Hexagones depuis le bas
 	Hexagons From Left	Hexagones depuis la gauche
 	Hexagons From Right	Hexagones depuis la droite
 	Hexagons From Top	Hexagones depuis le haut
-	Horizontal	Horizontal
 	Horizontal In	Horizontal vers l'intérieur
 	Horizontal Out	Horizontal vers l'extérieur
 	In Bounce	Entrée avec rebond
 	In with Bounce	Entrée avec rebond
-	Left	Gauche
 	Left Down	Gauche vers le bas
 	Left Up	Gauche vers le haut
-	Octagon	Octogone
 	Out Bounce	Sortie avec rebond
 	Out with Bounce	Sortie avec rebond
 	Particles In	Particules vers l'intérieur
 	Particles Out	Particules vers l'extérieur
-	Pentagon	Pentagone
 	Plus In	Croix vers l'intérieur
 	Plus Out	Croix vers l'extérieur
-	Right	Droite
 	Right Down	Droite vers le bas
 	Right Up	Droite vers le haut
 	Single Left	Simple à gauche
@@ -1378,7 +1327,6 @@
 	Smoothly From Right	En douceur depuis la droite
 	Smoothly Left	En douceur vers la gauche
 	Smoothly Right	En douceur vers la droite
-	Square	Carré
 	Strips In	Bandes vers l'intérieur
 	Strips Out	Bandes vers l'extérieur
 	Through Black	Via le noir
@@ -1392,20 +1340,14 @@
 	To Top	Vers le haut
 	To Top-Left	Vers le haut à gauche
 	To Top-Right	Vers le haut à droite
-	Triangle	Triangle
 	Up	Vers le haut
-	Vertical	Vertical
 	Vertical In	Vertical vers l'intérieur
 	Vertical Out	Vertical vers l'extérieur
 	Wedge	Coin
-	Words	Mots
-	Zoom In	Zoom avant
-	Zoom Out	Zoom arrière
 	Zoom and Rotate	Zoom et rotation
 	Airplane	Avion
 	Blinds	Stores
 	Box	Boîte
-	Checkerboard	Damier
 	Comb	Peigne
 	Conveyor	Convoyeur
 	Cover	Recouvrir
@@ -1417,8 +1359,6 @@
 	Fade	Fondu
 	Fall Over	Chute
 	Ferris Wheel	Grande roue
-	Flash	Flash
-	Flip	Retourner
 	Fly Through	Traversée
 	Fracture	Fracture
 	Gallery	Galerie
@@ -1433,18 +1373,14 @@
 	Peel Off	Décoller
 	Prestige	Prestige
 	Push	Poussée
-	Random	Aléatoire
 	Random Bars	Barres aléatoires
 	Reveal	Révéler
 	Ripple	Ondulation
-	Shape	Forme
 	Shred	Déchiqueter
-	Split	Fractionner
 	Switch	Basculer
 	Uncover	Découvrir
 	Vortex	Vortex
 	Wind	Vent
-	Window	Fenêtre
 	Wipe	Balayage
 	Appear	Apparition
 	Fly In	Vol vers l'intérieur
@@ -1456,7 +1392,6 @@
 	Dissolve In	Fondu en entrée
 	Peek In	Aperçu en entrée
 	Strips	Bandes
-	Expand	Développer
 	Rise Up	Monter
 	Spinner	Toupie
 	Pulse	Pulsation
@@ -1464,17 +1399,13 @@
 	Teeter	Balancement
 	Spin	Rotation
 	Grow/Shrink	Agrandir/Réduire
-	Desaturate	Désaturer
 	Darken	Assombrir
-	Lighten	Éclaircir
-	Transparency	Transparence
 	Object Color	Couleur de l'objet
 	Complementary Color	Couleur complémentaire
 	Line Color	Couleur du trait
 	Fill Color	Couleur de remplissage
 	Underline	Souligné
 	Bold Flash	Flash en gras
-	Wave	Vague
 	Disappear	Disparition
 	Fly Out	Vol vers l'extérieur
 	Float Out	Flottement vers l'extérieur
@@ -1483,7 +1414,6 @@
 	Peek Out	Aperçu en sortie
 	Sink Down	Descendre
 	Contract	Contracter
-	Lines	Lignes
 	Arcs	Arcs
 	Turns	Virages
 	Loops	Boucles
@@ -1506,7 +1436,6 @@
 	5 Point Star	Étoile à 5 branches
 	6 Point Star	Étoile à 6 branches
 	8 Point Star	Étoile à 8 branches
-	Heart	Cœur
 	Crescent Moon	Croissant de lune
 	Football	Ballon de football américain
 	Curved Square	Carré courbe
@@ -1518,7 +1447,6 @@
 	Neutron	Neutron
 	Custom Path	Trajectoire personnalisée
 	Play	Lire
-	Stop	Arrêter
 	Coral Reef	Récif corallien
 	Ember	Braise
 	Harbor	Port
